@@ -1,0 +1,8 @@
+Libraries Used:
+
+opencv-python
+mediapipe
+pyautogui
+speechrecognition
+pyttsx3
+numpy
